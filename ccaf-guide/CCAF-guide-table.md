@@ -1,6 +1,6 @@
 # CCAF-guide: concepts to check mapped to the study material
 
-Source: [CCAF-guide.md](CCAF-guide.md) (Section 6, task statements 1.1-5.6; Section 5 scenarios; Section 17 appendix). Study material: `study/<domain>/<task>/`, each topic has `1-concept-check.md` (Socratic tutor prompt) and `2-build-coach.md` (build exercise).
+Source: [CCAF-guide.md](CCAF-guide.md) (Section 6, task statements 1.1-5.6; Section 5 scenarios; Section 17 appendix). Study material: `../ccar-f`, each topic has `1-concept-check.md` (Socratic tutor prompt) and `2-build-coach.md` (build exercise).
 
 **Reading the table.** *KC* is the numbered item under "Key Concepts" in the topic's concept-check prompt; a letter in brackets is a sub-point inside that concept. Coverage, from the guide's Knowledge/Skills items against the study prompts:
 
