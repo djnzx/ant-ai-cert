@@ -1,0 +1,23 @@
+1. claude run in a headless mode
+2. claude run in a bare mode
+3. when subscription is used
+4. when token api is used
+4. caching
+
+5. what does it mean scoped tool:
+   - verify_claim - generic
+   - verify_fact - scoped
+
+7. tool_choice / tool_use with JSON schema
+8. validation-retry loop
+
+8. run a short round of exam-style multiple-choice questions on your weaker areas, particularly the tool_choice modes and consolidation.
+
+- Be able to explain why examples with reasoning generalise to new inputs and bare examples don't.
+
+MCP for students?
+  - shared prompts for tutoring topics
+  - tests
+  - triggering homework check
+  - ...
+  - analyze already existing MCP
